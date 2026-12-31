@@ -2,7 +2,11 @@
   "compilerOptions": {
     "target": "ES2020",
     "useDefineForClassFields": true,
-    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "lib": [
+      "ES2020",
+      "DOM",
+      "DOM.Iterable"
+    ],
     "module": "ESNext",
     "skipLibCheck": true,
     "moduleResolution": "bundler",
@@ -16,9 +20,15 @@
     "noUnusedParameters": false,
     "baseUrl": ".",
     "paths": {
-      "@residual/api-client": ["../../packages/api-client/src/index.ts"],
-      "@residual/ui": ["../../packages/ui/src/index.tsx"]
+      "@residual/api-client": [
+        "./src/api-client/index.ts"
+      ],
+      "@residual/ui": [
+        "./src/ui/index.tsx"
+      ]
     }
   },
-  "include": ["src", "../../packages/api-client/src", "../../packages/ui/src"]
+  "include": [
+    "src"
+  ]
 }
