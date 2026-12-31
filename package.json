@@ -1,0 +1,14 @@
+{
+  "name": "residual-platform-frontend",
+  "private": true,
+  "version": "0.0.1",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=apps/platform-admin && npm run build --workspace=apps/tenant-admin",
+    "dev:platform": "npm run dev --workspace=apps/platform-admin",
+    "dev:tenant": "npm run dev --workspace=apps/tenant-admin"
+  }
+}
