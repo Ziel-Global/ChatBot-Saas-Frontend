@@ -7,8 +7,7 @@
     "apps/*"
   ],
   "scripts": {
-    "build": "npm run build --workspace=apps/platform-admin && npm run build --workspace=apps/tenant-admin",
-    "dev:platform": "npm run dev --workspace=apps/platform-admin",
-    "dev:tenant": "npm run dev --workspace=apps/tenant-admin"
+    "dev": "npm run dev --workspace=apps/console",
+    "build": "npm run build --workspace=apps/console"
   }
 }
